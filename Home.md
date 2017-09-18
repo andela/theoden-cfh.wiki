@@ -1,1 +1,1 @@
-Welcome to the boromir-cfh wiki!
+Welcome to the theoden-cfh wiki!
